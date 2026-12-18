@@ -1,12 +1,18 @@
 # WikiCast for Mac
 
+[Try the interactive web preview](https://wikicast.leenlbma.chatgpt.site/#demo) · [中文体验](https://wikicast.leenlbma.chatgpt.site/zh/#demo)
+
 **Keep a note and the moment it came from.**
 
 WikiCast brings podcasts, videos and articles into a searchable Mac library. Select a takeaway to check the passage behind it. With timed material, you can go back to the moment it was said. A share card gives someone else a way to follow the same trail.
 
 **The Mac app is in development.** No public installer is available. This is the official home for product news, questions and feedback. There is no need to send a transcript or share your library.
 
-[Read updates](https://github.com/leenlbma/WikiCast-Community/releases) · [Subscribe via RSS](https://github.com/leenlbma/WikiCast-Community/releases.atom) · [Send feedback](https://github.com/leenlbma/WikiCast-Community/issues/new/choose) · [中文](#wikicast-中文社区)
+[Read updates](https://github.com/leenlbma/WikiCast-Community/releases) · [Subscribe via Atom](https://github.com/leenlbma/WikiCast-Community/releases.atom) · [Send feedback](https://github.com/leenlbma/WikiCast-Community/issues/new/choose) · [中文](#wikicast-中文社区)
+
+## Try a moment from the demo
+
+Open [Recording the Rain](https://wikicast.leenlbma.chatgpt.site/#demo) and choose **06:10**. Where should the microphone go? Check the exact words, then save a quote card with the timestamp. This is a fictional transcript with no audio. No upload or sign-up is needed.
 
 ## What's useful to report
 
@@ -25,6 +31,8 @@ WikiCast stores its library on your Mac. Generating an AI summary sends the rele
 **记得一句好话，也能找回它的出处。** WikiCast 把播客、视频和文章整理进 Mac 上的个人资料库。点要点就能读到对应原文。有时间码的内容还能回到当时那一刻，分享时也能把出处一起带上。
 
 Mac 客户端还在开发，暂未开放下载。这里发布产品动态，也收集使用问题和建议。
+
+打开[《如何录下一场雨的声音》](https://wikicast.leenlbma.chatgpt.site/zh/#demo)，选 **06:10**，看看话筒该往哪儿挪。核对原话后，可以保存一张带时间码的分享卡。这是虚构的文字示例，没有录音，无需注册或上传文件。
 
 [产品动态](https://github.com/leenlbma/WikiCast-Community/releases) · [订阅更新](https://github.com/leenlbma/WikiCast-Community/releases.atom) · [提交反馈](https://github.com/leenlbma/WikiCast-Community/issues/new/choose)
 
