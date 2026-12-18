@@ -1,6 +1,6 @@
 # WikiCast for Mac
 
-[Try the interactive web preview](https://wikicast.leenlbma.chatgpt.site/#demo) · [中文体验](https://wikicast.leenlbma.chatgpt.site/zh/#demo)
+[Watch the 45-second film](https://wikicast.leenlbma.chatgpt.site/#intro) · [Try the web preview](https://wikicast.leenlbma.chatgpt.site/#demo) · [中文介绍片](https://wikicast.leenlbma.chatgpt.site/zh/#intro) · [中文体验](https://wikicast.leenlbma.chatgpt.site/zh/#demo)
 
 **Keep a note and the moment it came from.**
 
@@ -12,7 +12,9 @@ WikiCast brings podcasts, videos and articles into a searchable Mac library. Sel
 
 ## Try a moment from the demo
 
-Open [Recording the Rain](https://wikicast.leenlbma.chatgpt.site/#demo) and choose **06:10**. Where should the microphone go? Check the exact words, then save a quote card with the timestamp. This is a fictional transcript with no audio. No upload or sign-up is needed.
+Where should the microphone go when it rains? [Open *Recording the Rain* at 06:10](https://wikicast.leenlbma.chatgpt.site/#moment-0610) to read the exact words. Choose **Copy moment link** to send a friend straight to the quote, or save a card with the timestamp. This fictional transcript needs no audio, upload or sign-up.
+
+[Which would you share?](https://github.com/leenlbma/WikiCast-Community/discussions/1) · [Follow WikiCast on Nostr](https://njump.me/npub18pq5ts48rm7texr0f48nl3pc0y7g99t26kjxz46nkmv7ddhm2chq42wq0s) · [Download the films and captions](https://github.com/leenlbma/WikiCast-Community/releases/tag/web-preview-2)
 
 [![Explore the timeline in the WikiCast web preview](https://github.com/leenlbma/WikiCast-Community/releases/download/web-preview-1/web-en-desktop.png)](https://wikicast.leenlbma.chatgpt.site/#demo)
 
@@ -36,7 +38,9 @@ WikiCast stores its library on your Mac. Generating an AI summary sends the rele
 
 Mac 客户端还在开发，暂未开放下载。这里发布产品动态，也收集使用问题和建议。
 
-打开[《如何录下一场雨的声音》](https://wikicast.leenlbma.chatgpt.site/zh/#demo)，选 **06:10**，看看话筒该往哪儿挪。核对原话后，可以保存一张带时间码的分享卡。这是虚构的文字示例，没有录音，无需注册或上传文件。
+录雨声时，话筒该往哪儿挪？点开[《如何录下一场雨的声音》的 06:10](https://wikicast.leenlbma.chatgpt.site/zh/#moment-0610)，就能读到原话。选「复制此刻链接」，朋友打开就能看到同一句。也可以保存一张带时间码的分享卡。这是虚构的文字示例，没有节目录音，无需注册或上传文件。
+
+[你会怎么分享这句话？](https://github.com/leenlbma/WikiCast-Community/discussions/1) · [关注 WikiCast 品牌账号](https://njump.me/npub18pq5ts48rm7texr0f48nl3pc0y7g99t26kjxz46nkmv7ddhm2chq42wq0s) · [下载双语介绍片和字幕](https://github.com/leenlbma/WikiCast-Community/releases/tag/web-preview-2)
 
 [![点击进入 WikiCast 中文互动预览](https://github.com/leenlbma/WikiCast-Community/releases/download/web-preview-1/web-zh-desktop.png)](https://wikicast.leenlbma.chatgpt.site/zh/#demo)
 
