@@ -14,6 +14,10 @@ WikiCast brings podcasts, videos and articles into a searchable Mac library. Sel
 
 Open [Recording the Rain](https://wikicast.leenlbma.chatgpt.site/#demo) and choose **06:10**. Where should the microphone go? Check the exact words, then save a quote card with the timestamp. This is a fictional transcript with no audio. No upload or sign-up is needed.
 
+[![Explore the timeline in the WikiCast web preview](https://github.com/leenlbma/WikiCast-Community/releases/download/web-preview-1/web-en-desktop.png)](https://wikicast.leenlbma.chatgpt.site/#demo)
+
+[Preview announcement](https://github.com/leenlbma/WikiCast-Community/releases/tag/web-preview-1) · [Press images and product description (ZIP)](https://github.com/leenlbma/WikiCast-Community/releases/download/web-preview-1/WikiCast-Web-Preview.zip)
+
 ## What's useful to report
 
 - **Something went wrong.** Which screen were you on, what did you select, and what happened? A short example you wrote yourself is ideal.
@@ -33,6 +37,10 @@ WikiCast stores its library on your Mac. Generating an AI summary sends the rele
 Mac 客户端还在开发，暂未开放下载。这里发布产品动态，也收集使用问题和建议。
 
 打开[《如何录下一场雨的声音》](https://wikicast.leenlbma.chatgpt.site/zh/#demo)，选 **06:10**，看看话筒该往哪儿挪。核对原话后，可以保存一张带时间码的分享卡。这是虚构的文字示例，没有录音，无需注册或上传文件。
+
+[![点击进入 WikiCast 中文互动预览](https://github.com/leenlbma/WikiCast-Community/releases/download/web-preview-1/web-zh-desktop.png)](https://wikicast.leenlbma.chatgpt.site/zh/#demo)
+
+[预览公告](https://github.com/leenlbma/WikiCast-Community/releases/tag/web-preview-1) · [产品介绍与配图（ZIP）](https://github.com/leenlbma/WikiCast-Community/releases/download/web-preview-1/WikiCast-Web-Preview.zip)
 
 [产品动态](https://github.com/leenlbma/WikiCast-Community/releases) · [订阅更新](https://github.com/leenlbma/WikiCast-Community/releases.atom) · [提交反馈](https://github.com/leenlbma/WikiCast-Community/issues/new/choose)
 
